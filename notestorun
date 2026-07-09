@@ -1,0 +1,5 @@
+cd e:\Projects\hcp-ai-crm\frontend
+npm run dev
+
+cd "E:\Projects\hcp-ai-crm\backend"
+E:\Projects\hcp-ai-crm\.venv\Scripts\uvicorn.exe main:app --reload --port 8000
